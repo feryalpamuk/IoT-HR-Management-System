@@ -15,7 +15,7 @@ Bu proje; bir personelin kart okutma anından (RFID/Buton), veritabanında maaş
 - **Veri Köprüsü:** Python (Serial, PyODBC)
 - **Görselleştirme:** Streamlit & Plotly
 
-## 🚀 Çalışma Mantığı
+## 🚀 Çalışma 
 1. **Donanım (Edge):** Personel giriş/çıkış verisi PIC üzerinden seri port (RS232) aracılığıyla gönderilir.
 2. **Haberleşme (Middleware):** Python scripti portu dinler ve gelen veriyi SQL Server'a anlık olarak işler.
 3. **Finansal Mantık (Backend):** SQL Server üzerinde kurgulanan `VIEW` yapısı, **2026 Asgari Ücret ($28.075,50$)** verisini baz alarak mesai süresine göre anlık hak ediş hesaplar.
