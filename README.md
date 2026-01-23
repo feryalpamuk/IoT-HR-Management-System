@@ -1,6 +1,6 @@
 # 📊 Endüstriyel IoT: Akıllı İK ve Dinamik Maaş Yönetim Sistemi
 
-Bu proje; bir personelin kart okutma anından (RFID/Buton), veritabanında maaş tahakkukunun oluşmasına kadar geçen tüm süreci kapsayan uçtan uca (end-to-end) bir mühendislik çözümüdür.
+Bu proje; bir personelin kart okutma anından (RFID/Buton), veritabanında maaş tahakkukunun oluşmasına kadar geçen tüm süreci kapsayan uçtan uca bir mühendislik çözümüdür.
 
 ## 🖼️ Proje Görünümü
 ![IK Dashboard](images/dashboard_ss.png)
