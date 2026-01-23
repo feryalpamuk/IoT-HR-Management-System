@@ -2,7 +2,7 @@
 
 Bu proje; bir personelin kart okutma anından (RFID/Buton), veritabanında maaş tahakkukunun oluşmasına kadar geçen tüm süreci kapsayan uçtan uca bir mühendislik çözümüdür.
 
-## 🖼️ Görünüm
+## 🖼️ Proje Görünümü
 ![IK Dashboard](images/dashboard_ss.png)
 ![IK Dashboard](images/dashboard_ss1.png)
 ![Sistem Mimarisi](images/proteus_sema1.png)
