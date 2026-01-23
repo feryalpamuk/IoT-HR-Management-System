@@ -26,3 +26,7 @@ Bu proje; bir personelin kart okutma anından (RFID/Buton), veritabanında maaş
 - `ik_proje.py`: Python veri transfer köprüsü.
 - `gösterge_paneli.py`: Streamlit web arayüzü kodu.
 - `database_setup.sql`: SQL tablo ve dinamik view şemaları.
+## ⚙️ Kurulum ve Çalıştırma
+1. `database_setup.sql` dosyasını SQL Server'da çalıştırarak veritabanını oluşturun.
+2. `ik_proje.py` dosyasını çalıştırarak Proteus ve SQL arasındaki bağı kurun.
+3. `streamlit run gösterge_paneli.py` komutuyla analiz panelini başlatın.
