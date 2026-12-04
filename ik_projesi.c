@@ -14,9 +14,6 @@
 #byte PORTE  = 0x09  
 #bit  LED_PIN = PORTE.0 
 
-// --- NovaMax 6V/150RPM enkoderli DC motor (L298N) ---
-#include "motor_novamax.h"
-
 // LCD Pinleri
 #define LCD_RS PIN_D1 
 #define LCD_E  PIN_D0 
@@ -51,7 +48,6 @@ void main() {
    TRISB = 0x07; // B0, B1, B2 giriþ
    TRISE = 0x00; // E0 çýkýþ (LED)
    lcd_init();
-   motor_init();   // Motor surucu: PWM + enkoder + PI (motor durur halde baslar)
    
    // Ýlk Açýlýþ Ekraný
    lcd_putc('\f');

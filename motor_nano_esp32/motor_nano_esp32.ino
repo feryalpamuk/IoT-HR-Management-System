@@ -35,12 +35,8 @@
 #define BUTTON_PIN  D2
 #define DEBOUNCE_MS 50
 
-// Butona basinca motorun donecegi sure (ms). Eski kodda bu deger yok;
-// kullanilacak sureyi buraya yazin.
-#define RUN_TIME_MS 0
-#if RUN_TIME_MS == 0
-  #error "RUN_TIME_MS ayarlanmadi: motorun butona basinca kac ms donecegini yazin."
-#endif
+// Butona basinca motorun donecegi sure (ms).
+#define RUN_TIME_MS 3000
 
 // --- Enkoder ---
 #define ENC_A_PIN D6
