@@ -23,7 +23,6 @@ Bu proje; bir personelin kart okutma anından (RFID/Buton), veritabanında maaş
 
 ## 📂 Proje Yapısı
 - `ik_projesi.c`: PIC mikrodenetleyici kaynak kodları.
-- `motor_nano_esp32/motor_nano_esp32.ino`: Arduino Nano ESP32 için enkoderli NovaMax motor sürücüsü; ilk motor kodunun kalibrasyonu (pinler, potansiyometre → duty eşlemesi, 150 ms döngü) korunur, butonla süreli aç (1) / kapa (0) eklenir.
 - `ik_proje.py`: Python veri transfer köprüsü.
 - `gösterge_paneli.py`: Streamlit web arayüzü kodu.
 - `database_setup.sql`: SQL tablo ve dinamik view şemaları.
