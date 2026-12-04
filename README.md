@@ -23,6 +23,7 @@ Bu proje; bir personelin kart okutma anından (RFID/Buton), veritabanında maaş
 
 ## 📂 Proje Yapısı
 - `ik_projesi.c`: PIC mikrodenetleyici kaynak kodları.
+- `motor_novamax.h`: NovaMax 6V/150 RPM enkoderli DC motor için L298N sürücü kodu (PWM RC2, IN1/IN2 RD6/RD7, enkoder A RC0/T1CKI, PI hız kontrolü, kilitlenme koruması).
 - `ik_proje.py`: Python veri transfer köprüsü.
 - `gösterge_paneli.py`: Streamlit web arayüzü kodu.
 - `database_setup.sql`: SQL tablo ve dinamik view şemaları.
